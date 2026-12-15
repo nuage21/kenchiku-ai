@@ -17,6 +17,10 @@ html{scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 ::selection{background:var(--accent);color:#fff}
 a{color:inherit}
+.nb{display:inline-block}
+.keep{white-space:nowrap}
+h1,h2,h3,.lead,.sec-body p,.pkg p,.flow p,.no-box .big{line-break:strict;text-wrap:pretty}
+.sec-body h2,.cta-sec h2{text-wrap:balance}
 
 /* drawing-paper grid */
 .grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;
@@ -61,6 +65,21 @@ nav a.cta-nav:hover{background:var(--ink);color:var(--paper)}
 .hero-meta dt{font-size:10px;letter-spacing:.38em;color:var(--muted);margin-bottom:6px}
 .hero-meta dd{font-family:var(--serif);font-size:clamp(17px,2.4vw,26px);letter-spacing:.06em}
 .hero-meta dd .yen{font-size:.62em;color:var(--muted);margin-right:4px}
+@media(max-width:640px){
+ .hero{padding-top:44px}
+ .hero .kicker{font-size:10px;letter-spacing:.3em;gap:12px}
+ .hero .kicker::after{width:40px}
+ .hero h1{font-size:clamp(34px,9.4vw,46px);line-height:1.42;letter-spacing:.03em}
+ .hero h1 .thin{font-size:.5em;letter-spacing:.1em;line-height:1.7}
+ .hero .lead{font-size:15px;line-height:2}
+ .sec-body h2{font-size:clamp(23px,6.3vw,30px);line-height:1.55}
+ .cta-sec h2{font-size:clamp(27px,7.4vw,34px)}
+ .pkg h3{font-size:20px}
+ .no-box{padding:26px 22px}
+ .no-box .big{font-size:20px;line-height:1.7}
+ .button{font-size:17px;letter-spacing:.14em;padding:20px 28px;white-space:nowrap}
+ .hero-meta dd{white-space:nowrap}
+}
 @media(max-width:640px){.hero-meta{grid-template-columns:1fr}.hero-meta div{border-left:none;border-top:1px solid var(--hair);padding-left:0}.hero-meta div:first-child{border-top:none}}
 
 /* marquee */
@@ -175,11 +194,11 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
     <div class="ghost" aria-hidden="true">UNWIND</div>
     <p class="vertical"><b>書類仕事</b>を、解きほぐす。</p>
     <p class="kicker">FOR BUILDERS &amp; ARCHITECTS</p>
-    <h1><span class="thin">木造住宅の工務店・設計事務所へ</span>建設会社の面倒な書類仕事、<br>全部ぶっ込みで<em>10万円</em>。</h1>
-    <p class="lead">申請書類から見積、数量拾い、発注リスト、施工写真、日報、議事録、安全書類まで。本来の家づくりに集中できるよう、写し替えと下書きづくりを仕組みにします。</p>
+    <h1><span class="thin"><span class="nb">木造住宅の工務店・</span><span class="nb">設計事務所へ</span></span><span class="nb">建設会社の</span><br><span class="nb">面倒な書類仕事、</span><br><span class="nb">全部ぶっ込みで</span><br><em class="keep"><span class="nb">10万円</span></em>。</h1>
+    <p class="lead"><span class="nb">申請書類から</span><span class="nb">見積、</span><span class="nb">数量拾い、</span><span class="nb">発注リスト、</span><span class="nb">施工写真、</span><span class="nb">日報、</span><span class="nb">議事録、</span><span class="nb">安全書類まで。</span><span class="nb">本来の家づくりに</span><span class="nb">集中できるよう、</span><span class="nb">写し替えと</span><span class="nb">下書きづくりを</span><span class="nb">仕組みにします。</span></p>
     <dl class="hero-meta">
       <div><dt>PACKAGE</dt><dd>全部ぶっ込み 12点</dd></div>
-      <div><dt>PRICE</dt><dd><span class="yen">¥</span>100,000</dd></div>
+      <div><dt>PRICE</dt><dd><span class="yen">¥</span><span class="nb">100,000</span></dd></div>
       <div><dt>SUPPORT</dt><dd>月額は相談して決める</dd></div>
     </dl>
   </div>
@@ -189,21 +208,21 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
   <section id="concept">
     <div class="sec-label rv"><div class="no">01</div><div class="en">CONCEPT</div><div class="jp">考え方</div></div>
     <div class="sec-body rv">
-      <h2>家づくりそのものではない仕事が、<br>一番時間を奪っている。</h2>
-      <p>同じ物件名、同じ住所、同じ面積を、確認申請・長期優良住宅・省エネの書類に何度も写している。2025年4月から省エネ基準適合が義務化されて、書類はさらに増えました。</p>
-      <p>見積、数量拾い、資材の発注リスト、施工写真の整理、日報、議事録、安全書類。現場監督も設計士も、<strong>本来の仕事以外に時間を取られています</strong>。</p>
-      <p>物件情報を1枚のシートに入れると、共通欄がまとめて埋まります。入力はプルダウンで選ぶだけ。その他の書類も、AIで下書きを作る形に整えます。人は確認と判断に集中できます。</p>
+      <h2><span class="nb">家づくりそのものではない</span><span class="nb">仕事が、</span><br><span class="nb">一番時間を</span><span class="nb">奪っている。</span></h2>
+      <p>同じ物件名、同じ住所、同じ面積を、<span class="nb">確認申請</span>・<span class="nb">長期優良住宅</span>・省エネの書類に何度も写している。2025年4月から<span class="nb">省エネ基準適合</span>が義務化されて、書類はさらに増えました。</p>
+      <p>見積、<span class="nb">数量拾い</span>、資材の<span class="nb">発注リスト</span>、<span class="nb">施工写真</span>の整理、日報、<span class="nb">議事録</span>、<span class="nb">安全書類</span>。<span class="nb">現場監督</span>も設計士も、<strong><span class="nb">本来の仕事以外</span>に時間を取られています</strong>。</p>
+      <p><span class="nb">物件情報</span>を1枚のシートに入れると、<span class="nb">共通欄</span>がまとめて埋まります。入力は<span class="nb">プルダウン</span>で選ぶだけ。その他の書類も、AIで下書きを作る形に整えます。人は確認と判断に集中できます。</p>
       <div class="diagram">
         <div class="d-box">
           <div class="t">INPUT — 入れるのは一度だけ</div>
-          <div class="b">物件情報シート</div>
-          <ul><li>物件名・住所・面積</li><li>構造・仕様・等級</li><li>プルダウンで選ぶだけ</li></ul>
+          <div class="b"><span class="nb">物件情報シート</span></div>
+          <ul><li>物件名・住所・面積</li><li>構造・仕様・等級</li><li><span class="nb">プルダウン</span>で選ぶだけ</li></ul>
         </div>
         <div class="d-arrow">→</div>
         <div class="d-out">
-          <div class="d-box"><div class="t">OUTPUT 01</div><div class="b">確認申請の共通欄</div></div>
-          <div class="d-box"><div class="t">OUTPUT 02</div><div class="b">長期優良住宅の共通欄</div></div>
-          <div class="d-box"><div class="t">OUTPUT 03</div><div class="b">省エネ書類の共通欄</div></div>
+          <div class="d-box"><div class="t">OUTPUT 01</div><div class="b"><span class="nb">確認申請</span>の<span class="nb">共通欄</span></div></div>
+          <div class="d-box"><div class="t">OUTPUT 02</div><div class="b"><span class="nb">長期優良住宅</span>の<span class="nb">共通欄</span></div></div>
+          <div class="d-box"><div class="t">OUTPUT 03</div><div class="b">省エネ書類の<span class="nb">共通欄</span></div></div>
         </div>
       </div>
     </div>
@@ -212,20 +231,20 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
   <section id="package">
     <div class="sec-label rv"><div class="no">02</div><div class="en">PACKAGE</div><div class="jp">中身 12点</div></div>
     <div class="sec-body rv" style="max-width:none">
-      <h2>10万円に含まれるもの</h2>
+      <h2><span class="keep"><span class="nb">10万円</span></span>に含まれるもの</h2>
       <div class="pkg">
-        <article><div class="num">01</div><h3>申請書類Excel</h3><p>物件情報シート1枚で、確認申請・長期優良住宅・省エネ書類の共通欄をまとめて埋めるExcel。提出前チェック表付き。</p></article>
-        <article><div class="num">02</div><h3>教育資料</h3><p>省エネ基準・長期優良住宅・確認申請の全体像、等級6クリアの考え方、よくある落とし穴。中学生でも分かる図解と流れでまとめました。</p></article>
-        <article><div class="num">03</div><h3>省エネ仕様の相談</h3><p>無料の外皮計算ツールの使い方、建研ウェブプログラムへ渡すXML作成の進め方、御社の仕様整備の支援、等級6クリアの具体指導。</p></article>
-        <article><div class="num">04</div><h3>見積作成の支援</h3><p>現地調査のメモや動画、過去の見積をもとに、見積書の下書きを作る仕組みづくりを支援します。</p></article>
-        <article><div class="num">05</div><h3>図面からの数量拾い・積算の支援</h3><p>図面から数量を拾い、積算の下書きを作る進め方を整えます。最終確認は御社で行っていただきます。</p></article>
-        <article><div class="num">06</div><h3>資材発注リスト生成</h3><p>物件ごとに必要な資材を一覧にし、発注漏れを減らすリストづくりを支援します。</p></article>
-        <article><div class="num">07</div><h3>施工写真の分類・整理</h3><p>撮りためた施工写真を、工程や場所ごとに分類して整理する仕組みづくりを支援します。</p></article>
-        <article><div class="num">08</div><h3>音声入力による日報作成</h3><p>現場で話した内容から日報の下書きを作る形を整えます。書く時間を減らします。</p></article>
-        <article><div class="num">09</div><h3>打ち合わせ議事録作成</h3><p>打ち合わせの録音やメモから、決まったことと宿題が分かる議事録の下書きを作ります。</p></article>
-        <article><div class="num">10</div><h3>施工計画書・安全書類作成の支援</h3><p>施工計画書や安全書類の下書きづくりと、過去書類の使い回し方を整えます。</p></article>
-        <article><div class="num">11</div><h3>ウェブページの見直し</h3><p>付帯提案・希望者向け。これからのAI時代に選ばれる会社になるために、ウェブページを作り替える相談もまとめて受けます。</p></article>
-        <article><div class="num">12</div><h3>3次元CADの紹介</h3><p>3次元CADの導入について、紹介もできます。</p></article>
+        <article><div class="num">01</div><h3><span class="nb">申請書類</span>Excel</h3><p><span class="nb">物件情報シート</span>1枚で、<span class="nb">確認申請</span>・<span class="nb">長期優良住宅</span>・省エネ書類の<span class="nb">共通欄</span>をまとめて埋めるExcel。提出前チェック表付き。</p></article>
+        <article><div class="num">02</div><h3>教育資料</h3><p>省エネ基準・<span class="nb">長期優良住宅</span>・<span class="nb">確認申請</span>の全体像、<span class="nb">等級6クリア</span>の考え方、よくある落とし穴。中学生でも分かる図解と流れでまとめました。</p></article>
+        <article><div class="num">03</div><h3>省エネ仕様の相談</h3><p>無料の<span class="nb">外皮計算ツール</span>の使い方、建研<span class="nb">ウェブプログラム</span>へ渡すXML作成の進め方、御社の<span class="nb">仕様整備</span>の支援、<span class="nb">等級6クリア</span>の具体指導。</p></article>
+        <article><div class="num">04</div><h3>見積作成の支援</h3><p><span class="nb">現地調査</span>のメモや動画、過去の見積をもとに、<span class="nb">見積書</span>の下書きを作る<span class="nb">仕組みづくり</span>を支援します。</p></article>
+        <article><div class="num">05</div><h3>図面からの<span class="nb">数量拾い</span>・積算の支援</h3><p>図面から数量を拾い、積算の下書きを作る進め方を整えます。最終確認は御社で行っていただきます。</p></article>
+        <article><div class="num">06</div><h3>資材<span class="nb">発注リスト</span>生成</h3><p>物件ごとに必要な資材を一覧にし、<span class="nb">発注漏れ</span>を減らすリストづくりを支援します。</p></article>
+        <article><div class="num">07</div><h3><span class="nb">施工写真</span>の分類・整理</h3><p>撮りためた<span class="nb">施工写真</span>を、工程や場所ごとに分類して整理する<span class="nb">仕組みづくり</span>を支援します。</p></article>
+        <article><div class="num">08</div><h3><span class="nb">音声入力</span>による日報作成</h3><p>現場で話した内容から日報の下書きを作る形を整えます。書く時間を減らします。</p></article>
+        <article><div class="num">09</div><h3><span class="nb">打ち合わせ</span><span class="nb">議事録</span>作成</h3><p><span class="nb">打ち合わせ</span>の録音やメモから、決まったことと宿題が分かる<span class="nb">議事録</span>の下書きを作ります。</p></article>
+        <article><div class="num">10</div><h3><span class="nb">施工計画書</span>・<span class="nb">安全書類</span>作成の支援</h3><p><span class="nb">施工計画書</span>や<span class="nb">安全書類</span>の<span class="nb">下書きづくり</span>と、過去書類の使い回し方を整えます。</p></article>
+        <article><div class="num">11</div><h3>ウェブページの見直し</h3><p><span class="nb">付帯提案</span>・希望者向け。これからのAI時代に選ばれる会社になるために、ウェブページを作り替える相談もまとめて受けます。</p></article>
+        <article><div class="num">12</div><h3><span class="nb">3次元CAD</span>の紹介</h3><p><span class="nb">3次元CAD</span>の導入について、紹介もできます。</p></article>
       </div>
     </div>
   </section>
@@ -233,9 +252,9 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
   <section id="about">
     <div class="sec-label rv"><div class="no">03</div><div class="en">ABOUT</div><div class="jp">作った人</div></div>
     <div class="sec-body rv">
-      <h2>ややこしいことを、<br>簡単に説明するのが仕事です。</h2>
-      <p>木造戸建て住宅の省エネ計算と、確認申請・性能表示の実務をやっています。</p>
-      <p>大手住宅メーカー向けに、プルダウンで選ぶだけで申請書類が完成するExcelを作ったことがあります。あの仕組みを、工務店・設計事務所でも使える形に一から作り直しました。</p>
+      <h2><span class="nb">ややこしいことを、</span><br><span class="nb">簡単に説明するのが</span><span class="nb">仕事です。</span></h2>
+      <p>木造戸建て住宅の<span class="nb">省エネ計算</span>と、<span class="nb">確認申請</span>・<span class="nb">性能表示</span>の実務をやっています。</p>
+      <p>大手<span class="nb">住宅メーカー</span>向けに、<span class="nb">プルダウン</span>で選ぶだけで<span class="nb">申請書類</span>が完成するExcelを作ったことがあります。あの仕組みを、<span class="nb">工務店・設計事務所</span>でも使える形に一から作り直しました。</p>
       <p>屋号はUnwind。意味は「解きほぐす」。整理すること、仕組み化することが得意です。</p>
     </div>
   </section>
@@ -245,10 +264,10 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
     <div class="sec-body rv">
       <div class="price-big">
         <div class="cap">全部ぶっ込みパッケージ</div>
-        <div class="amount">100,000<small>円</small></div>
+        <div class="amount"><span class="nb">100,000</span><small>円</small></div>
       </div>
-      <p style="margin-top:34px">月額サポート（様式変更への更新と相談）は、額を固定しません。<strong>御社の使い方に合わせて、相談して決めます。</strong>相談1回いくらという単発の形でも大丈夫です。</p>
-      <p>お支払いはクレジットカード等（Square）で受け付けます。</p>
+      <p style="margin-top:34px"><span class="nb">月額サポート</span>（<span class="nb">様式変更</span>への更新と相談）は、額を固定しません。<strong>御社の使い方に合わせて、相談して決めます。</strong>相談1回いくらという単発の形でも大丈夫です。</p>
+      <p>お支払いは<span class="nb">クレジットカード</span>等（Square）で受け付けます。</p>
     </div>
   </section>
 
@@ -256,7 +275,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
     <div class="sec-label rv"><div class="no">05</div><div class="en">SCOPE</div><div class="jp">やらないこと</div></div>
     <div class="sec-body rv">
       <div class="no-box">
-        <p class="big">確認申請の代理はしません。<br>設計業務も、構造計算もやりません。</p>
+        <p class="big"><span class="nb">確認申請の代理は</span><span class="nb">しません。</span><br><span class="nb">設計業務も、</span><span class="nb">構造計算も</span><span class="nb">やりません。</span></p>
         <p>申請や最終確認は御社ご自身で行っていただきます。当方がやるのは、書類づくりの仕組みと、仕様の相談までです。</p>
       </div>
     </div>
@@ -265,12 +284,12 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
   <section id="flow">
     <div class="sec-label rv"><div class="no">06</div><div class="en">FLOW</div><div class="jp">進め方</div></div>
     <div class="sec-body rv" style="max-width:none">
-      <h2>最初の1物件まで</h2>
+      <h2>最初の<span class="keep">1物件</span>まで</h2>
       <div class="flow">
         <div><div class="step">STEP 01</div><h3>相談</h3><p>今の書類仕事のどこが一番面倒か聞きます。</p></div>
-        <div><div class="step">STEP 02</div><h3>仕組みづくり</h3><p>御社の仕様に合わせて、Excelと資料、各種の下書きづくりを整えます。</p></div>
-        <div><div class="step">STEP 03</div><h3>最初の1物件</h3><p>使い方を一緒に確認し、最初の1物件で回します。</p></div>
-        <div><div class="step">STEP 04</div><h3>更新と相談</h3><p>様式が変わったら月額サポートで更新。相談は単発でも月額でも。</p></div>
+        <div><div class="step">STEP 02</div><h3><span class="nb">仕組みづくり</span></h3><p>御社の仕様に合わせて、Excelと資料、各種の<span class="nb">下書きづくり</span>を整えます。</p></div>
+        <div><div class="step">STEP 03</div><h3><span class="nb">最初の1物件</span></h3><p>使い方を一緒に確認し、<span class="nb">最初の1物件</span>で回します。</p></div>
+        <div><div class="step">STEP 04</div><h3>更新と相談</h3><p>様式が変わったら<span class="nb">月額サポート</span>で更新。相談は単発でも月額でも。</p></div>
       </div>
     </div>
   </section>
@@ -278,7 +297,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent)}
   <section id="contact" class="cta-sec">
     <div class="sec-label rv"><div class="no">07</div><div class="en">CONTACT</div><div class="jp">相談</div></div>
     <div class="sec-body rv">
-      <h2>まずは、今一番面倒な<br>書類仕事を1つ。</h2>
+      <h2><span class="nb">まずは、</span><span class="nb">今一番面倒な</span><br><span class="nb">書類仕事を</span><span class="keep">1つ。</span></h2>
       <p>そこから仕組みにできるかどうかを、一緒に見ます。</p>
       <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdr4ES9n0az4PD9wCefHS38uhbbSzqvn1djrDuEOGNYU-mNJA/viewform" target="_blank" rel="noopener">相談フォームはこちら<span class="arr">→</span></a>
     </div>
