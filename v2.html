@@ -75,6 +75,15 @@ section.s .wrap{display:grid;grid-template-columns:280px 1fr;gap:48px;padding-to
 .steps li::before{content:"0" counter(s);font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-size:22px;color:var(--acc)}
 .faq dt{font-weight:500;font-size:17px;margin-top:28px}
 .faq dd{font-size:15px;color:var(--mute);margin-top:6px}
+/* together */
+.loop{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border:1px solid var(--rule);background:var(--white)}
+.loop>div{padding:30px 26px;position:relative}
+.loop>div+div{border-left:1px solid var(--rule)}
+.loop .k{font-size:13px;letter-spacing:.2em;color:var(--acc)}
+.loop h3{font-size:18px;font-weight:500;margin:8px 0 6px}
+.loop p{font-size:14px;color:var(--mute)}
+.loop .back{grid-column:1/-1;border-left:0!important;border-top:1px solid var(--rule);padding:16px 26px;font-size:14px;color:var(--acc)}
+.small{font-size:13px;color:var(--mute);margin-top:18px}
 footer{border-top:1px solid var(--rule);padding:48px 0;font-size:13px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer a{margin-right:24px}
@@ -104,6 +113,8 @@ footer a{margin-right:24px}
   .s h2{font-size:26px}
   .lead{font-size:15px}
   .grid3{grid-template-columns:1fr}
+  .loop{grid-template-columns:1fr}
+  .loop>div+div{border-left:0;border-top:1px solid var(--rule)}
   .list li{flex-direction:column;gap:2px}
   .list li span:last-child{text-align:left}
   .pricebig{font-size:44px}
@@ -114,7 +125,7 @@ footer a{margin-right:24px}
 <body>
 <header><div class="wrap">
   <div class="logo serif">UNWIND</div>
-  <nav><a href="#what">Package</a><a href="#flow">Flow</a><a href="#price">Price</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#what">Package</a><a href="#together">Together</a><a href="#flow">Flow</a><a href="#price">Price</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -122,7 +133,7 @@ footer a{margin-right:24px}
     <div class="label">FOR BUILDERS ／ 建設会社向け</div>
     <h1 class="serif">申請書は、<br><span class="nb">一度の入力で、</span><br>そろう。</h1>
     <p class="sub">確認申請・性能評価・<span class="nb">長期優良住宅・BELS</span></p>
-    <p class="sub2">入力画面を埋めると、<span class="nb">国や機関の様式どおりの</span><span class="nb">申請書ができます。</span></p>
+    <p class="sub2">使う人と一緒に育てる、申請書づくりのツールです。<br>入力画面を埋めると、<span class="nb">国や機関の様式どおりの</span><span class="nb">申請書ができます。</span></p>
     <div class="price"><span class="yen serif">¥150,000</span><small>税込・買い切り　改善版はずっとお送りします</small></div>
     <div class="btns">
       <a class="btn" href="#what">見本を見る</a>
@@ -178,12 +189,26 @@ footer a{margin-right:24px}
       <li><span class="n serif">2</span><div><b>誤りが残っている<span class="nb">可能性はあります</span></b>見つかった誤りを直した版も、使う中で良くした版も、改善版として期限なしで購入者全員にお送りします。</div></li>
       <li><span class="n serif">3</span><div><b>AIの使い方の相談も、<span class="nb">15万円に入っています</span></b>相談は2回・各60分まで。申請の考え方と、ExcelやAIの使い方の相談です。個別の物件の確認や代行はしません。</div></li>
     </ul>
-    <div class="voice"><p class="serif">建設業界の仕事を、もっとAIで楽にしたいと思っています。このパッケージは、そのための最初の一歩です。使ってみて気づいたことは、ぜひ教えてください。次の版に入れて、全員にお送りします。</p><small>UNWIND</small></div>
+    <div class="voice"><p class="serif">建設業界の仕事を、もっとAIで楽にしたいと思っています。このパッケージは、そのための最初の一歩です。使ってみて気づいたことを教えてください。一緒に、使いやすい申請ツールに育てていけたらうれしいです。</p><small>UNWIND</small></div>
+  </div>
+</div></section>
+
+<section class="s" id="together"><div class="wrap">
+  <div><div class="num">04 ／ TOGETHER</div><h2 class="serif">一緒に育てる、<br>申請ツール。</h2></div>
+  <div>
+    <p class="lead">このExcelは、完成品として売り切るものではありません。使う人の声で、少しずつ良くしていく申請ツールです。</p>
+    <div class="loop">
+      <div><div class="k">01</div><h3>使う</h3><p>実際の物件で入力して、申請書を作ります。</p></div>
+      <div><div class="k">02</div><h3>気づいたことを送る</h3><p>使いにくい所、誤り、ほしい欄を、ご意見フォームから。</p></div>
+      <div><div class="k">03</div><h3>改善版が届く</h3><p>直した版を、購入者全員にお送りします。期限はありません。</p></div>
+      <div class="back">→ 届いた改善版を使って、また 01 へ。国や機関の様式が変わったときも、改善版で合わせます。</div>
+    </div>
+    <p class="small">いただいたご意見をどう入れるか、いつの版に入れるかは、こちらで決めます。すべてのご要望に応えることはお約束できません。</p>
   </div>
 </div></section>
 
 <section class="s" id="price"><div class="wrap">
-  <div><div class="num">04 ／ PRICE</div><h2 class="serif">料金と、含まれるもの</h2></div>
+  <div><div class="num">05 ／ PRICE</div><h2 class="serif">料金と、含まれるもの</h2></div>
   <div>
     <p class="pricebig serif">¥150,000</p>
     <p class="lead">税込・買い切り。お支払いはカード払い（Square）のみです。</p>
@@ -198,7 +223,7 @@ footer a{margin-right:24px}
 </div></section>
 
 <section class="s" id="flow"><div class="wrap">
-  <div><div class="num">05 ／ FLOW</div><h2 class="serif">お申し込みから<br>お使いいただくまで</h2></div>
+  <div><div class="num">06 ／ FLOW</div><h2 class="serif">お申し込みから<br>お使いいただくまで</h2></div>
   <div>
     <ol class="steps">
       <li><div><b>お申し込み</b><br><span style="color:var(--mute)">下のフォームから。カード払いのご案内をお送りします。</span></div></li>
@@ -214,7 +239,7 @@ footer a{margin-right:24px}
 </div></section>
 
 <section class="s" id="contact"><div class="wrap">
-  <div><div class="num">06 ／ CONTACT</div><h2 class="serif">お申し込み・ご相談</h2></div>
+  <div><div class="num">07 ／ CONTACT</div><h2 class="serif">お申し込み・ご相談</h2></div>
   <div>
     <p class="lead">お申し込みとご質問は、フォームからお送りください。</p>
     <div class="btns"><a class="btn solid" href="https://docs.google.com/forms/d/e/1FAIpQLSdr4ES9n0az4PD9wCefHS38uhbbSzqvn1djrDuEOGNYU-mNJA/viewform" target="_blank" rel="noopener">フォームを開く</a></div>
