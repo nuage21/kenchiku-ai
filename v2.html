@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>申請書は、一度の入力で、そろう。｜Unwind</title>
+<meta name="description" content="建設会社向け 申請書まとめ入力パッケージ。確認申請・性能評価・長期優良住宅・BELSの申請書を、入力画面から様式どおりに作るExcelと教育資料、相談2回。150,000円（税込）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f4f1;--ink:#1e1e1c;--mute:#76746e;--rule:#d6d3cc;--acc:#344a58;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP","Noto Sans CJK JP",sans-serif;font-size:16px;line-height:1.9;letter-spacing:.02em}
+img{max-width:100%;display:block}
+a{color:inherit}
+.serif{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-weight:400}
+.wrap{max-width:1248px;margin:0 auto;padding:0 48px}
+.nb{display:inline-block}
+/* nav */
+header{border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:96px}
+.logo{font-size:20px;letter-spacing:.38em}
+nav a{margin-left:40px;font-size:15px;color:var(--mute);text-decoration:none;letter-spacing:.04em}
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding-top:88px;padding-bottom:96px;align-items:start}
+.label{font-size:13px;letter-spacing:.24em;color:var(--acc)}
+.hero h1{font-size:62px;line-height:1.45;margin:28px 0 36px;letter-spacing:.04em}
+.hero .sub{font-size:18px}
+.hero .sub2{font-size:15px;color:var(--mute);margin-top:6px}
+.price{border-top:1px solid var(--rule);margin-top:40px;padding-top:22px;display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;max-width:440px}
+.price .yen{font-size:40px;line-height:1.2}
+.price small{font-size:14px;color:var(--mute)}
+.btns{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-width:184px;height:56px;padding:0 24px;font-size:16px;text-decoration:none;border:1px solid var(--ink)}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:var(--white)}
+.note{font-size:13px;color:var(--mute);margin-top:22px}
+.shots{position:relative}
+.cap{font-size:13px;letter-spacing:.14em;color:var(--acc);margin-bottom:10px}
+.card{background:var(--white);border:1px solid #e1dfda;box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.shot1{width:88%}
+.shot2{width:84%;margin:56px 0 0 auto}
+.link-line{display:none}
+/* sections */
+section.s{border-top:1px solid var(--rule)}
+section.s .wrap{display:grid;grid-template-columns:280px 1fr;gap:48px;padding-top:96px;padding-bottom:96px}
+.num{font-size:13px;letter-spacing:.24em;color:var(--acc)}
+.s h2{font-size:34px;line-height:1.6;margin-top:14px;letter-spacing:.04em}
+.lead{font-size:17px;max-width:640px}
+.lead+.lead{margin-top:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:48px}
+.grid3>div{background:var(--bg);padding:28px 26px}
+.grid3 h3{font-size:17px;font-weight:500;margin-bottom:8px}
+.grid3 p{font-size:14px;color:var(--mute)}
+.fig{margin-top:44px}
+.fig figcaption{font-size:13px;color:var(--mute);margin-top:12px}
+.list{margin-top:36px;border-top:1px solid var(--rule)}
+.list li{list-style:none;display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.list li span:first-child{font-size:17px}
+.list li span:last-child{font-size:14px;color:var(--mute);text-align:right}
+.box{margin-top:36px;padding:26px 28px;border:1px solid var(--rule);background:var(--white);font-size:15px}
+.honest{list-style:none;margin-top:40px}
+.honest li{display:grid;grid-template-columns:56px 1fr;padding:26px 0;border-bottom:1px solid var(--rule)}
+.honest li:first-child{border-top:1px solid var(--rule)}
+.honest b{font-weight:500;font-size:18px;display:block;margin-bottom:6px}
+.honest .n{font-size:22px;color:var(--acc)}
+.voice{margin-top:44px;padding-left:24px;border-left:2px solid var(--acc)}
+.voice p{font-size:18px;line-height:2}
+.voice small{display:block;margin-top:12px;font-size:13px;letter-spacing:.2em;color:var(--acc)}
+.pricebig{font-size:56px;line-height:1.2;margin:36px 0 6px}
+.steps{list-style:none;margin-top:40px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:72px 1fr;padding:22px 0;border-bottom:1px solid var(--rule)}
+.steps li:first-child{border-top:1px solid var(--rule)}
+.steps li::before{content:"0" counter(s);font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-size:22px;color:var(--acc)}
+.faq dt{font-weight:500;font-size:17px;margin-top:28px}
+.faq dd{font-size:15px;color:var(--mute);margin-top:6px}
+footer{border-top:1px solid var(--rule);padding:48px 0;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{margin-right:24px}
+/* tablet */
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:56px}
+  section.s .wrap{grid-template-columns:1fr;gap:20px}
+}
+/* phone */
+@media (max-width:600px){
+  body{font-size:15px}
+  .wrap{padding:0 22px}
+  header .wrap{height:64px}
+  .logo{font-size:16px;letter-spacing:.3em}
+  nav{display:none}
+  .hero .wrap{padding-top:44px;padding-bottom:64px}
+  .hero h1{font-size:36px;margin:18px 0 22px}
+  .hero .sub{font-size:16px}
+  .price .yen{font-size:34px}
+  .btns{flex-direction:column}
+  .btn{width:100%;height:58px}
+  .shot1,.shot2{width:100%}
+  .shots picture img{width:100%}
+  .shot2{margin-top:36px}
+  .link-line{display:none}
+  section.s .wrap{padding-top:64px;padding-bottom:64px}
+  .s h2{font-size:26px}
+  .lead{font-size:15px}
+  .grid3{grid-template-columns:1fr}
+  .list li{flex-direction:column;gap:2px}
+  .list li span:last-child{text-align:left}
+  .pricebig{font-size:44px}
+  .voice p{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo serif">UNWIND</div>
+  <nav><a href="#what">Package</a><a href="#flow">Flow</a><a href="#price">Price</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="label">FOR BUILDERS ／ 建設会社向け</div>
+    <h1 class="serif">申請書は、<br><span class="nb">一度の入力で、</span><br>そろう。</h1>
+    <p class="sub">確認申請・性能評価・<span class="nb">長期優良住宅・BELS</span></p>
+    <p class="sub2">入力画面を埋めると、<span class="nb">国や機関の様式どおりの</span><span class="nb">申請書ができます。</span></p>
+    <div class="price"><span class="yen serif">¥150,000</span><small>税込・買い切り　改善版はずっとお送りします</small></div>
+    <div class="btns">
+      <a class="btn" href="#what">見本を見る</a>
+      <a class="btn solid" href="#contact">申し込む・相談する</a>
+    </div>
+    <p class="note">図面や計算書は別にご用意ください。申請の代行・内容の確認はしません。</p>
+  </div>
+  <div class="shots">
+    <div class="cap">01　入力画面</div>
+    <picture><source media="(max-width:600px)" srcset="assets/input_sp.png"><img class="card shot1" src="assets/input.png" alt="入力画面の例。物件名と、出す申請を選ぶ欄"></picture>
+    <span class="link-line" aria-hidden="true"></span>
+    <div class="shot2">
+      <picture><source media="(max-width:600px)" srcset="assets/form_sp.png"><img class="card" src="assets/form.png" alt="できあがった確認申請書の第一面の例"></picture>
+      <div class="cap" style="margin-top:12px">02　できあがる申請書（確認申請書　第一面）</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="what"><div class="wrap">
+  <div><div class="num">01 ／ WHAT</div><h2 class="serif">入力は1か所。<br>書類は様式どおり。</h2></div>
+  <div>
+    <p class="lead">黄色の欄を上から埋めるだけです。会社のことは最初に1回、物件のことは毎回。同じ情報を、申請書ごとに書き写す手間がなくなります。</p>
+    <div class="grid3">
+      <div><h3>入れるのは黄色の欄だけ</h3><p>入れ忘れは赤で知らせます。</p></div>
+      <div><h3>国や機関の様式のまま</h3><p>原本と1欄ずつ照らし合わせています。</p></div>
+      <div><h3>出す順番も1枚に</h3><p>何を・どこに・いつ出すかが並びます。</p></div>
+    </div>
+    <figure class="fig"><picture><source media="(max-width:600px)" srcset="assets/flow_sp.png"><img class="card" src="assets/flow.png" alt="提出の流れシートの例。順番、出す書類、出す先"></picture><figcaption>提出の流れ（見本の物件）</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="s" id="scope"><div class="wrap">
+  <div><div class="num">02 ／ SCOPE</div><h2 class="serif">作れる申請書</h2></div>
+  <div>
+    <ul class="list">
+      <li><span>確認申請</span><span>申請書・委任状</span></li>
+      <li><span>設計住宅性能評価</span><span>申請書・委任状</span></li>
+      <li><span>長期使用構造等の確認</span><span>申請書・委任状</span></li>
+      <li><span>長期優良住宅の認定</span><span>申請書</span></li>
+      <li><span>BELS</span><span>申請書・委任状</span></li>
+      <li><span>建設住宅性能評価</span><span>申請書・委任状</span></li>
+      <li><span>仕様書</span><span>社内の控え</span></li>
+    </ul>
+    <p class="box">図面、建築計画概要書、設計内容説明書、計算書、維持保全計画書、施工状況報告書は、このExcelでは作りません。いつもどおり御社でご用意ください。</p>
+  </div>
+</div></section>
+
+<section class="s" id="honest"><div class="wrap">
+  <div><div class="num">03 ／ HONEST</div><h2 class="serif">AIで作りました。<br>だから、正直に書きます。</h2></div>
+  <div>
+    <ul class="honest">
+      <li><span class="n serif">1</span><div><b>AIで作り、<span class="nb">人が照らし合わせました</span></b>申請書は、国や評価機関の原本の様式と、実務の経験がある者が1欄ずつ照らし合わせています。</div></li>
+      <li><span class="n serif">2</span><div><b>誤りが残っている<span class="nb">可能性はあります</span></b>購入から1年以内に見つかった誤りは、直した版を無償でお渡しします。改善版は、期限なしで購入者全員にお送りします。</div></li>
+      <li><span class="n serif">3</span><div><b>AIの使い方の相談も、<span class="nb">15万円に入っています</span></b>相談は2回・各60分まで。申請の考え方と、ExcelやAIの使い方の相談です。個別の物件の確認や代行はしません。</div></li>
+    </ul>
+    <div class="voice"><p class="serif">建設業界の仕事を、もっとAIで楽にしたいと思っています。このパッケージは、そのための最初の一歩です。使ってみて気づいたことは、ぜひ教えてください。次の版に入れて、全員にお送りします。</p><small>UNWIND</small></div>
+  </div>
+</div></section>
+
+<section class="s" id="price"><div class="wrap">
+  <div><div class="num">04 ／ PRICE</div><h2 class="serif">料金と、含まれるもの</h2></div>
+  <div>
+    <p class="pricebig serif">¥150,000</p>
+    <p class="lead">税込・買い切り。お支払いはカード払い（Square）のみです。</p>
+    <ul class="list">
+      <li><span>申請書まとめ入力Excel</span><span>Excel 2019以降・Microsoft 365（Windows）</span></li>
+      <li><span>教育資料（PDF）</span><span>申請の基本から、Excelの使い方まで</span></li>
+      <li><span>相談 2回</span><span>購入から1年以内・各60分。3回目からは1回10,000円（税込）</span></li>
+      <li><span>改善版</span><span>期限なし。様式が変わったときも合わせます</span></li>
+    </ul>
+    <p class="box">申請の代理・代行、審査への対応、申請書の内容の確認はしていません。申請は御社で行っていただきます。</p>
+  </div>
+</div></section>
+
+<section class="s" id="flow"><div class="wrap">
+  <div><div class="num">05 ／ FLOW</div><h2 class="serif">お申し込みから<br>お使いいただくまで</h2></div>
+  <div>
+    <ol class="steps">
+      <li><div><b>お申し込み</b><br><span style="color:var(--mute)">下のフォームから。カード払いのご案内をお送りします。</span></div></li>
+      <li><div><b>お支払い</b><br><span style="color:var(--mute)">Squareのカード払いです。</span></div></li>
+      <li><div><b>お届け</b><br><span style="color:var(--mute)">お支払いの確認から3営業日以内に、ダウンロード先をメールでお送りします。</span></div></li>
+      <li><div><b>お使いいただく</b><br><span style="color:var(--mute)">教育資料を見ながら入力。迷ったら相談をご利用ください。</span></div></li>
+    </ol>
+    <dl class="faq">
+      <dt>Macでも使えますか？</dt><dd>動作を確かめているのは、Windowsの Excel 2019以降と Microsoft 365 です。</dd>
+      <dt>キャンセルはできますか？</dt><dd>ダウンロード先をお送りする前なら、全額返金します。お送りしたあとの返金はできません。</dd>
+    </dl>
+  </div>
+</div></section>
+
+<section class="s" id="contact"><div class="wrap">
+  <div><div class="num">06 ／ CONTACT</div><h2 class="serif">お申し込み・ご相談</h2></div>
+  <div>
+    <p class="lead">お申し込みとご質問は、フォームからお送りください。</p>
+    <div class="btns"><a class="btn solid" href="https://docs.google.com/forms/d/e/1FAIpQLSdr4ES9n0az4PD9wCefHS38uhbbSzqvn1djrDuEOGNYU-mNJA/viewform" target="_blank" rel="noopener">フォームを開く</a></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSfBOE1Ik9sbKXBnCaOC_il-lSG73cMyI4CjHIGRknfYWqSnmg/viewform" target="_blank" rel="noopener">ご意見フォーム（ご購入の方）</a></div>
+  <div class="serif">© Unwind</div>
+</div></footer>
+</body>
+</html>
