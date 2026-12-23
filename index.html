@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>建築士の時間を、いい家づくりに戻す。｜Unwind</title>
-<meta name="description" content="建設会社向け 申請書まとめ入力パッケージ。確認申請・性能評価・長期優良住宅・BELSの申請書を、入力画面から様式どおりに作るExcelと教育資料、相談2回。150,000円（税込）。">
+<meta name="description" content="建築士の時間を、いい家づくりに戻す。建設会社向け 申請書まとめ入力パッケージ。確認申請・性能評価・長期優良住宅・BELSの申請書を、入力1回で様式どおりにそろえるExcelと教育資料、相談2回。150,000円（税込）。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
@@ -54,7 +54,8 @@ nav a{margin-left:40px;font-size:15px;color:var(--mute);text-decoration:none;let
 .sheets b{font-weight:500;margin-left:40px;font-size:20px;align-self:center}
 .koma img{width:100%}
 .kh small{font-size:12px;color:var(--mute);letter-spacing:.04em;margin-left:auto}
-.kfoot{font-size:12px;color:var(--mute);padding-bottom:40px;margin-top:-64px}
+.hero .wrap{padding-bottom:28px}
+.kfoot{font-size:12px;color:var(--mute);padding-bottom:72px}
 /* sections */
 section.s{border-top:1px solid var(--rule)}
 section.s .wrap{display:grid;grid-template-columns:280px 1fr;gap:48px;padding-top:96px;padding-bottom:96px}
@@ -97,6 +98,16 @@ section.s .wrap{display:grid;grid-template-columns:280px 1fr;gap:48px;padding-to
 .loop p{font-size:14px;color:var(--mute)}
 .loop .back{grid-column:1/-1;border-left:0!important;border-top:1px solid var(--rule);padding:16px 26px;font-size:14px;color:var(--acc)}
 .small{font-size:13px;color:var(--mute);margin-top:18px}
+/* calc */
+.calc{margin-top:44px;padding:30px 30px 26px;background:var(--white);border:1px solid var(--rule)}
+.calc h3{font-size:22px;margin-bottom:6px}
+.cm{font-size:13px;color:var(--mute)}
+.cf{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0}
+.cf label{display:flex;flex-direction:column;font-size:14px;gap:6px;position:relative}
+.cf input{width:220px;height:48px;padding:0 44px 0 14px;font:inherit;font-size:18px;border:1px solid var(--rule);background:#fffbe8}
+.cf label span{position:absolute;right:14px;bottom:11px;font-size:14px;color:var(--mute)}
+.co{font-size:16px;border-top:1px solid var(--rule);padding-top:18px}
+.co b{font-size:30px;font-weight:400;color:var(--acc);margin:0 4px}
 footer{border-top:1px solid var(--rule);padding:48px 0;font-size:13px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer a{margin-right:24px}
@@ -113,7 +124,7 @@ footer a{margin-right:24px}
   .logo{font-size:16px;letter-spacing:.3em}
   nav{display:none}
   .hero .wrap{padding-top:44px;padding-bottom:64px;grid-template-columns:1fr}
-  .kfoot{margin-top:-40px}
+  .kfoot{padding-bottom:48px}
   .hero h1{font-size:36px;margin:18px 0 22px}
   .hero .sub{font-size:16px}
   .price .yen{font-size:34px}
@@ -133,13 +144,16 @@ footer a{margin-right:24px}
   .list li span:last-child{text-align:left}
   .pricebig{font-size:44px}
   .voice p{font-size:16px}
+  .cf input{width:100%}
+  .cf label{width:100%}
+  .co b{font-size:26px;display:block}
 }
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <div class="logo serif">UNWIND</div>
-  <nav><a href="#what">Package</a><a href="#together">Together</a><a href="#flow">Flow</a><a href="#price">Price</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#vision">Vision</a><a href="#value">Value</a><a href="#ai">AI</a><a href="#price">Price</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -174,10 +188,18 @@ footer a{margin-right:24px}
 <p class="wrap kfoot">見本の物件で6つの申請をすべて出す場合、建築主の名前と住所は申請書・委任状の11枚に入ります。</p>
 </section>
 
-<section class="s" id="what"><div class="wrap">
-  <div><div class="num">01 ／ WHAT</div><h2 class="serif">入力は1か所。<br>書類は様式どおり。</h2></div>
+<section class="s" id="vision"><div class="wrap">
+  <div><div class="num">01 ／ VISION</div><h2 class="serif">なぜ、<br>この道具を<br>つくるのか</h2></div>
   <div>
-    <p class="lead">黄色の欄を上から埋めるだけです。会社のことは最初に1回、物件のことは毎回。同じ情報を、申請書ごとに書き写す手間がなくなります。</p>
+    <div class="voice"><p class="serif">いい家をつくるのが、建築士の仕事です。お客さんとの打ち合わせや、図面を考えることに時間を使ってほしい。同じことを何枚もの書類に書き写す事務に、建築士の時間を取られている場合ではありません。</p><small>UNWIND</small></div>
+    <p class="lead" style="margin-top:36px">だから、申請書の書き写しを、入力1回で済む形にしました。</p>
+  </div>
+</div></section>
+
+<section class="s" id="what"><div class="wrap">
+  <div><div class="num">02 ／ HOW</div><h2 class="serif">入力は1か所。<br>書類は<br>様式どおり。</h2></div>
+  <div>
+    <p class="lead">黄色の欄を上から埋めるだけです。会社のことは最初に1回、物件のことは毎回。</p>
     <div class="grid3">
       <div><h3>入れるのは黄色の欄だけ</h3><p>入れ忘れは赤で知らせます。</p></div>
       <div><h3>国や機関の様式のまま</h3><p>原本と1欄ずつ照らし合わせています。</p></div>
@@ -188,7 +210,7 @@ footer a{margin-right:24px}
 </div></section>
 
 <section class="s" id="scope"><div class="wrap">
-  <div><div class="num">02 ／ SCOPE</div><h2 class="serif">作れる申請書</h2></div>
+  <div><div class="num">03 ／ SCOPE</div><h2 class="serif">作れる申請書</h2></div>
   <div>
     <ul class="list">
       <li><span>確認申請</span><span>申請書・委任状</span></li>
@@ -203,22 +225,41 @@ footer a{margin-right:24px}
   </div>
 </div></section>
 
-<section class="s" id="honest"><div class="wrap">
-  <div><div class="num">03 ／ HONEST</div><h2 class="serif">AIで作りました。<br>だから、正直に書きます。</h2></div>
+<section class="s" id="value"><div class="wrap">
+  <div><div class="num">04 ／ VALUE</div><h2 class="serif">15万円で、<br>手に入るもの</h2></div>
   <div>
-    <ul class="honest">
-      <li><span class="n serif">1</span><div><b>AIで作り、<span class="nb">人が照らし合わせました</span></b>申請書は、国や評価機関の原本の様式と、実務の経験がある者が1欄ずつ照らし合わせています。</div></li>
-      <li><span class="n serif">2</span><div><b>誤りが残っている<span class="nb">可能性はあります</span></b>見つかった誤りを直した版も、使う中で良くした版も、改善版として期限なしで購入者全員にお送りします。</div></li>
-      <li><span class="n serif">3</span><div><b>AIの使い方の相談も、<span class="nb">15万円に入っています</span></b>相談は2回・各60分まで。申請の考え方と、ExcelやAIの使い方の相談です。個別の物件の確認や代行はしません。</div></li>
-    </ul>
-    <div class="voice"><p class="serif">建設業界の仕事を、もっとAIで楽にしたいと思っています。このパッケージは、そのための最初の一歩です。使ってみて気づいたことを教えてください。一緒に、使いやすい申請ツールに育てていけたらうれしいです。</p><small>UNWIND</small></div>
+    <div class="grid3">
+      <div><h3>事務の時間が浮く</h3><p>同じ情報の書き写しがなくなります。浮いた時間は、打ち合わせや図面に。</p></div>
+      <div><h3>新人教育にも使える</h3><p>教育資料は、申請の基本からExcelの使い方まで。新しく入った人への説明に使えます。</p></div>
+      <div><h3>改善版が届き続ける</h3><p>誤りの修正も、様式が変わったときの対応も。期限なしでお届けします。</p></div>
+    </div>
+    <p class="small">社内で使う人数に制限はありません。相談2回（各60分）も料金に含まれます。</p>
+    <div class="calc">
+      <h3 class="serif">何時間減れば、<span class="nb">元が取れるか</span></h3>
+      <p class="cm">御社の数字を入れてください。減る時間は会社ごとに違うので、何時間減るかはお約束しません。</p>
+      <div class="cf">
+        <label>1年に申請する物件の数<input id="cn" type="number" inputmode="numeric" min="1" step="1" value="12"><span>件</span></label>
+        <label>書類をつくる人の人件費（1時間あたり）<input id="cw" type="number" inputmode="numeric" min="1" step="100" value="3000"><span>円</span></label>
+      </div>
+      <p class="co">1年目に元が取れるのは、1物件あたり <b id="cr" class="serif">約4時間10分</b> 減ったとき</p>
+      <p class="cm" id="cx">150,000円 ÷ 12件 ÷ 3,000円 で計算しています。2年目からは改善版を追加の費用なしで使えます。</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="ai"><div class="wrap">
+  <div><div class="num">05 ／ AI</div><h2 class="serif">AIを使う<br>時代の、<br>土台になる。</h2></div>
+  <div>
+    <p class="lead">入力画面には、申請に要る項目が名前つきで1か所にそろいます。AIに読ませたり、ほかの道具につないだりしやすい形です。</p>
+    <p class="box">AIの活用法は、Unwindの井川がお教えします。相談2回（各60分）の中で、申請の考え方やExcelの使い方と合わせてご相談ください。3回目からは1回60分10,000円（税込）です。</p>
+    <p class="small">AIで申請がすべて自動になる、とはお約束しません。申請書の確認と提出は、これまでどおり御社で行っていただきます。</p>
   </div>
 </div></section>
 
 <section class="s" id="together"><div class="wrap">
-  <div><div class="num">04 ／ TOGETHER</div><h2 class="serif">一緒に育てる、<br>申請ツール。</h2></div>
+  <div><div class="num">06 ／ TOGETHER</div><h2 class="serif">一緒に育てる、<br>申請ツール。</h2></div>
   <div>
-    <p class="lead">このExcelは、完成品として売り切るものではありません。使う人の声で、少しずつ良くしていく申請ツールです。</p>
+    <p class="lead">AIで作り、国や評価機関の原本の様式と、実務の経験がある者が1欄ずつ照らし合わせました。それでも誤りが残っている可能性はあります。だから、使う人の声で良くしていきます。</p>
     <div class="loop">
       <div><div class="k">01</div><h3>使う</h3><p>実際の物件で入力して、申請書を作ります。</p></div>
       <div><div class="k">02</div><h3>気づいたことを送る</h3><p>使いにくい所、誤り、ほしい欄を、ご意見フォームから。</p></div>
@@ -230,22 +271,22 @@ footer a{margin-right:24px}
 </div></section>
 
 <section class="s" id="price"><div class="wrap">
-  <div><div class="num">05 ／ PRICE</div><h2 class="serif">料金と、含まれるもの</h2></div>
+  <div><div class="num">07 ／ PRICE</div><h2 class="serif">料金と、<br>含まれるもの</h2></div>
   <div>
     <p class="pricebig serif">¥150,000</p>
     <p class="lead">税込・買い切り。お支払いはカード払い（Square）のみです。</p>
     <ul class="list">
       <li><span>申請書まとめ入力Excel</span><span>Excel 2019以降・Microsoft 365（Windows）</span></li>
       <li><span>教育資料（PDF）</span><span>申請の基本から、Excelの使い方まで</span></li>
-      <li><span>相談 2回（無料）</span><span>各60分。3回目からは1回60分10,000円（税込）</span></li>
+      <li><span>相談 2回（無料）</span><span>各60分。申請の考え方、Excel、AIの活用法。3回目からは1回60分10,000円（税込）</span></li>
       <li><span>改善版</span><span>期限なし。誤りの修正と、様式が変わったときの対応も含みます</span></li>
     </ul>
-    <p class="box">申請の代理・代行、審査への対応、申請書の内容の確認はしていません。申請は御社で行っていただきます。</p>
+    <p class="box">申請の代理・代行、審査への対応、申請書の内容の確認はしていません。個別の物件の計算・図面・申請書も見ません。申請は御社で行っていただきます。</p>
   </div>
 </div></section>
 
 <section class="s" id="flow"><div class="wrap">
-  <div><div class="num">06 ／ FLOW</div><h2 class="serif">お申し込みから<br>お使いいただくまで</h2></div>
+  <div><div class="num">08 ／ FLOW</div><h2 class="serif">お申し込みから<br>使い始めるまで</h2></div>
   <div>
     <ol class="steps">
       <li><div><b>お申し込み</b><br><span style="color:var(--mute)">「申し込む」ボタンからSquareの決済ページへ進みます。</span></div></li>
@@ -255,13 +296,14 @@ footer a{margin-right:24px}
     </ol>
     <dl class="faq">
       <dt>Macでも使えますか？</dt><dd>動作を確かめているのは、Windowsの Excel 2019以降と Microsoft 365 です。</dd>
+      <dt>社内で何人まで使えますか？</dt><dd>購入した会社の中では、人数の制限はありません。社外への配布、転売、貸与はできません。</dd>
       <dt>キャンセルはできますか？</dt><dd>ダウンロード先をお送りする前なら、全額返金します。お送りしたあとの返金はできません。</dd>
     </dl>
   </div>
 </div></section>
 
 <section class="s" id="contact"><div class="wrap">
-  <div><div class="num">07 ／ CONTACT</div><h2 class="serif">お申し込み・ご相談</h2></div>
+  <div><div class="num">09 ／ CONTACT</div><h2 class="serif">お申し込み・<br>ご相談</h2></div>
   <div>
     <p class="lead">お申し込みはカード払いの決済ページから。買う前のご質問やご相談は、フォームからお送りください。</p>
     <div class="btns"><a class="btn solid" href="https://square.link/u/k24utMH1" target="_blank" rel="noopener">申し込む（カード払い）</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdr4ES9n0az4PD9wCefHS38uhbbSzqvn1djrDuEOGNYU-mNJA/viewform" target="_blank" rel="noopener">まず相談する</a></div>
@@ -272,5 +314,18 @@ footer a{margin-right:24px}
   <div><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSfBOE1Ik9sbKXBnCaOC_il-lSG73cMyI4CjHIGRknfYWqSnmg/viewform" target="_blank" rel="noopener">ご意見フォーム（ご購入の方）</a></div>
   <div class="serif">© Unwind</div>
 </div></footer>
+<script>
+(function(){
+  var n=document.getElementById('cn'),w=document.getElementById('cw'),r=document.getElementById('cr'),x=document.getElementById('cx');
+  function f(){
+    var a=parseFloat(n.value),b=parseFloat(w.value);
+    if(!(a>0)||!(b>0)){r.textContent='—';return;}
+    var m=Math.round(150000/a/b*60),h=Math.floor(m/60),mm=m%60;
+    r.textContent='約'+(h?h+'時間':'')+(mm||!h?mm+'分':'');
+    x.textContent='150,000円 ÷ '+a.toLocaleString('ja-JP')+'件 ÷ '+b.toLocaleString('ja-JP')+'円 で計算しています。2年目からは改善版を追加の費用なしで使えます。';
+  }
+  n.addEventListener('input',f);w.addEventListener('input',f);f();
+})();
+</script>
 </body>
 </html>
